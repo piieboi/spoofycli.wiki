@@ -1,4 +1,4 @@
-![headerphoto](htpps://piieboi/spoofycli/assets/header.png)
+![headerphoto](https://github.com/piieboi/spoofycli/blob/main/assets/header.png)
 
 # Welcome to the Spoofy CLI Wiki!
 
