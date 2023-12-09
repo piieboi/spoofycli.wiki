@@ -1,4 +1,4 @@
-![headerphoto](https://github.com/piieboi/spoofycli/blob/main/assets/header.png)
+![headerphoto](https://github.com/piieboi/spoofycli/blob/main/assets/header_Spoofy_2.png)
 
 # Welcome to the Spoofy CLI Wiki!
 
@@ -15,9 +15,15 @@
 
 ## Pricing:
 ### Direct: 
-* $15 USD Crypto (Bitcoin, Monero)
-* $20 USD Steam Gift Card, Amazon Gift Card.
+* $15 USD Crypto 🪙 (Bitcoin or Monero)
+* $20 USD Steam Gift Card
+* $20 USD Amazon Gift Card
 * ~~$20 USD PayPal~~ (Unavailable)
+* ~~$20 CashApp~~ (Unavailable)
+
+*(i)* Check the Server, there may be an event happening currently...
+
+[Where To Buy?](https://github.com/piieboi/spoofycli/wiki/Purchasing)
 
 ### Indirect:
 * Meet with an "Authorized Dealer"
