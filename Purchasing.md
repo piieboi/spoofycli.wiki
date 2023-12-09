@@ -14,6 +14,7 @@ see pricing channel
 - Check their role
   - **ONLY AUTHORIZED DEALERS can get an Authorized Dealer Role**
   - **ONLY OWNERS can get an Owner role.**
+
 (i) Winter Event in Progress... Role names have changed, check the Info channel. 
 - Make Sure: they provide you with a copy of: 
   - **PAL** (Pie's Advanced License)
